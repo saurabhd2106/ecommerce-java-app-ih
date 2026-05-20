@@ -15,6 +15,8 @@ public class App
         SpringApplication.run(App.class, args);
          String userName, password;
          password = 'abc123';
+
+         String API_KEY = "hjdhcjdsbckjjsdacbsdvcjhdsbc";
     }
 }
 
