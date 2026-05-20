@@ -13,5 +13,10 @@ public class App
     public static void main( String[] args )
     {
         SpringApplication.run(App.class, args);
+         String userName, password;
+         password = 'abc123';
+
+         String API_KEY = "hjdhcjdsbckjjsdacbsdvcjhdsbc";
     }
 }
+
